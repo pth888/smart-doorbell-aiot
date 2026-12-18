@@ -1,0 +1,6 @@
+# 손 제스처 암호 기반 스마트 출입 관리 AIoT 디바이스 (라즈베리파이 5)
+# 설치: pip install -r requirements.txt
+# mediapipe가 opencv-contrib-python(cv2)과 numpy를 함께 설치하므로 opencv-python은 따로 넣지 않는다
+# (opencv-python과 opencv-contrib-python을 같이 설치하면 cv2가 충돌할 수 있음)
+mediapipe>=1.2.3
+gpiozero>=1.6.2
